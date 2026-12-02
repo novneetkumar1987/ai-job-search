@@ -39,6 +39,18 @@ or build one with `/add-portal`.
 - **hiring.cafe** — Aggregator pulling from company ATS pages (Greenhouse, Lever, Ashby, Workday); good for catching ESG roles at companies that don't post on job boards; filter by remote
 - **ycombinator.com/jobs** — Y Combinator-backed startup jobs; relevant for ESG SaaS (Watershed, Sweep, Net0 and others are YC-backed); many remote-first; filter by sustainability/climate/ESG
 
+### ATS platforms — search directly for ESG roles before they reach job boards
+- **boards.greenhouse.io** — Greenhouse Software (already tracked)
+- **jobs.lever.co** — Employ/Lever (already tracked)
+- **jobs.ashbyhq.com** — Ashby; used by many ESG SaaS and climate tech startups
+- **apply.workable.com** — Workable; widely used by mid-size ESG consultancies
+- **jobs.smartrecruiters.com** — SmartRecruiters; large corporates and DFIs
+- **myworkdayjobs.com** — Workday; Big 4, global banks, corporates with strong sustainability teams
+- **jobs.jobvite.com** — Jobvite; mid-market companies
+- **icims.com** — ICIMS; enterprise companies including financial services
+- **bamboohr.com** — BambooHR; SMEs and ESG SaaS startups
+- **applytojob.com** — ApplyToJob; global employers including impact-focused firms
+
 ### Employer career pages — global remote-first targets
 - **DFIs/Multilaterals:** IFC (worldbank.org/jobs), ADB (adb.org/careers), AIIB (aiib.org/en/about-aiib/who-we-are/careers), BII/CDC (bii.co.uk/jobs), FMO (fmo.nl/work-at-fmo), DEG, Proparco, GIZ, OECD
 - **Global ESG consultancies:** South Pole (southpole.com/careers), ERM Group (erm.com/careers), Anthesis (anthesisgroup.com/careers), Systemiq (systemiq.earth/careers), Climate Advisory (South Pole parent)
@@ -190,10 +202,21 @@ site:linkedin.com/jobs "BRSR" OR "CSRD" OR "IFRS S2" remote global Director OR "
 site:linkedin.com/jobs "IFC Performance Standards" OR "ESMS" OR "ESG due diligence" remote global
 ```
 
-**ATS systems (Greenhouse / Lever — employer career pages):**
+**ATS systems — employer career pages (Boolean query: site:[ats] ("[Role]") ("[Location]")):**
+
+> These are the ATS platforms companies use to post jobs directly. Many roles appear here before — or instead of — LinkedIn/Naukri. Use Boolean: `site:[ats] ("ESG" OR "sustainability" OR "GHG") ("remote" OR "Remote India" OR "Remote APAC" OR "Work from anywhere")`.
+
 ```
-site:greenhouse.io "sustainability" OR "ESG" OR "climate" remote India
-site:lever.co "sustainability" OR "ESG" OR "climate risk" remote India
+site:boards.greenhouse.io ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:jobs.lever.co ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:jobs.ashbyhq.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:apply.workable.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:jobs.smartrecruiters.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:myworkdayjobs.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:jobs.jobvite.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:icims.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:bamboohr.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
+site:applytojob.com ("ESG" OR "sustainability" OR "GHG" OR "climate risk") ("remote" OR "Remote India" OR "Remote APAC")
 ```
 
 **Employer career pages — direct search:**
