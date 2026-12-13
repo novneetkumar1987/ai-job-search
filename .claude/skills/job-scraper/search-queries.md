@@ -9,9 +9,15 @@
 
 ## Installed portal CLIs (primary for `/scrape`)
 
-No portal CLIs installed yet. All searches use WebSearch.
-Copy CLIs for your market from https://github.com/ai-job-search-dev/community-portals
-or build one with `/add-portal`.
+| Portal | Status | Region | Invocation |
+|--------|--------|--------|------------|
+| `linkedin-search` | ✅ enabled | Global | `bun run .agents/skills/linkedin-search/cli/src/cli.ts search -q "<term>" -l "<location>" --jobage 14 --limit 20 --format json` |
+| `freehire-search` | ✅ enabled | MENA / APAC | `bun run .agents/skills/freehire-search/cli/src/cli.ts search -q "<term>" --region mena,apac --jobage 14 --limit 20 --format json --no-description` |
+| `gracklehq-search` | ❌ disabled | Games industry — not relevant | — |
+| `into-design-systems-search` | ❌ disabled | Design jobs — not relevant | — |
+| `remotegamejobs-search` | ❌ disabled | Game industry — not relevant | — |
+
+**Coverage gap:** No portal CLIs for Naukri, iimjobs, GulfTalent, NaukriGulf. These boards use WebSearch fallback. Run `/add-portal` to build a Naukri CLI.
 
 ---
 
@@ -92,6 +98,17 @@ Relocate with family. Target: Director / Senior Director ESG, CSO, Head of Susta
 Pay target: USD 130-170K tax-free base, USD 200K total package.
 Ramadan (8 Feb - 9 Mar 2027): front-load Gulf applications in January.
 
+#### Plain terms (portal CLIs — LinkedIn + freehire)
+```
+ESG Director
+Head of Sustainability
+Sustainability Director
+Director ESG
+Senior Director Sustainability
+CSO Chief Sustainability
+Head ESG
+```
+
 #### WebSearch queries — Saudi Arabia
 ```
 site:linkedin.com/jobs "ESG" OR "sustainability" OR "Head of Sustainability" Riyadh 2026
@@ -164,6 +181,15 @@ site:naukri.com "Head of Sustainability" OR "ESG Lead" OR "Sustainability Direct
 
 IFC PS due diligence is the differentiator. Target: ESG/E&S specialists at DFIs, PE firms, lenders, rating agencies.
 
+#### Plain terms (portal CLIs)
+```
+ESG Due Diligence
+IFC Performance Standards
+Environmental Social Governance Finance
+ESG Private Equity
+Sustainable Finance ESG
+```
+
 #### WebSearch queries
 ```
 site:linkedin.com/jobs "IFC Performance Standards" OR "ESMS" OR "Equator Principles" ESG India remote 2026
@@ -207,6 +233,15 @@ site:linkedin.com/jobs "SBTi" OR "science based targets" Director India remote 2
 ### Priority 3: Global Remote — International Employers Hiring from India
 
 Fully remote at DFIs, multilaterals, global ESG consultancies, ESG SaaS. India-based acceptable.
+
+#### Plain terms (portal CLIs)
+```
+ESG Director remote
+Sustainability Director remote
+Climate Risk Director remote
+ESG Assurance remote
+GHG Lead remote
+```
 
 #### WebSearch queries
 ```
