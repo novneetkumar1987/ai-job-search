@@ -101,14 +101,33 @@ Pay target: USD 130-170K tax-free base, USD 200K total package.
 Ramadan (8 Feb - 9 Mar 2027): front-load Gulf applications in January.
 
 #### Plain terms (portal CLIs — LinkedIn + freehire)
+One term per CLI call. Covers all 8 keyword categories at Director/Head/VP level for Gulf.
 ```
 ESG Director
 Head of Sustainability
 Sustainability Director
 Director ESG
 Senior Director Sustainability
-CSO Chief Sustainability
-Head ESG
+Chief Sustainability Officer
+Head of ESG
+VP Sustainability
+Sustainability Strategy Director
+Corporate Sustainability Director
+ESG Lead
+Head of Climate
+Climate Risk Director
+Climate Strategy Director
+Net Zero Director
+Decarbonisation Director
+GHG Director
+Carbon Management Director
+ESG Assurance Director
+Sustainability Assurance Director
+ESG Due Diligence Director
+Environmental Social Director
+Head of Responsible Investment
+ESG Transformation Director
+Sustainability Transformation
 ```
 
 #### WebSearch queries — Saudi Arabia
@@ -116,13 +135,21 @@ Head ESG
 site:linkedin.com/jobs "ESG" OR "sustainability" OR "Head of Sustainability" Riyadh 2026
 site:linkedin.com/jobs "sustainability director" OR "ESG director" OR "CSO" Saudi Arabia 2026
 site:linkedin.com/jobs "ESG" OR "sustainability" NEOM OR "Red Sea Global" OR ROSHN OR Qiddiya 2026
+site:linkedin.com/jobs "climate risk" OR "net zero" OR "decarbonisation" Director "Saudi Arabia" 2026
+site:linkedin.com/jobs "GHG" OR "carbon accounting" OR "Scope 3" Director "Saudi Arabia" 2026
+site:linkedin.com/jobs "ESG assurance" OR "sustainability assurance" OR "ISAE 3000" "Saudi Arabia" 2026
 site:gulftlent.com "ESG" OR "sustainability" OR "Head of Sustainability" Saudi Arabia
+site:gulftlent.com "climate" OR "GHG" OR "carbon" sustainability "Saudi Arabia"
 site:bayt.com "ESG" OR "sustainability" director OR "senior manager" Saudi Arabia
+site:bayt.com "climate risk" OR "net zero" OR "GHG" director "Saudi Arabia"
 site:naukrigulf.com "ESG" OR "sustainability" OR "GHG" director OR "senior manager" Saudi Arabia
-site:foreground.io "ESG" OR "sustainability" director Saudi Arabia
+site:foreground.io "ESG" OR "sustainability" OR "climate" director Saudi Arabia
 "sustainability director" OR "head of sustainability" OR "ESG director" Riyadh 2026 jobs
 site:gulftalent.com "ESG" OR "sustainability" director "Saudi Arabia" 2026
 "ESG" OR "sustainability" "Director" "Riyadh" OR "Jeddah" OR "Dammam" jobs 2026
+"chief sustainability officer" OR "CSO" OR "head of sustainability" Saudi Arabia 2026 jobs
+"Vision 2030" "ESG" OR "sustainability" OR "climate" director jobs 2026
+"Saudi Green Initiative" OR "SGI" sustainability director jobs 2026
 ```
 
 #### WebSearch queries — UAE
@@ -130,21 +157,31 @@ site:gulftalent.com "ESG" OR "sustainability" director "Saudi Arabia" 2026
 site:linkedin.com/jobs "ESG" OR "sustainability" OR "Head of Sustainability" Dubai OR "Abu Dhabi" 2026
 site:linkedin.com/jobs "ESG director" OR "sustainability director" OR "Head of ESG" UAE 2026
 site:linkedin.com/jobs "ESG" OR "sustainability" Masdar OR ADNOC OR Mubadala OR Aldar Dubai 2026
+site:linkedin.com/jobs "climate risk" OR "TCFD" OR "IFRS S2" Director Dubai OR UAE 2026
+site:linkedin.com/jobs "GHG" OR "carbon accounting" OR "net zero" Director Dubai OR UAE 2026
+site:linkedin.com/jobs "ESG assurance" OR "sustainability assurance" OR "ISAE 3000" Dubai OR UAE 2026
+site:linkedin.com/jobs "ESG due diligence" OR "IFC Performance Standards" Director UAE 2026
+site:linkedin.com/jobs "responsible investment" OR "impact reporting" OR "SFDR" Director UAE 2026
 site:bayt.com "ESG" OR "sustainability" director OR "senior manager" UAE 2026
+site:bayt.com "climate" OR "GHG" OR "net zero" director UAE 2026
 site:naukrigulf.com "ESG" OR "sustainability" OR "TCFD" director OR "senior manager" Dubai
 site:gulftlent.com "ESG" OR "sustainability" director Dubai OR "Abu Dhabi"
 "head of sustainability" OR "ESG director" OR "sustainability director" Dubai OR UAE 2026 jobs
-"BRSR" OR "CSRD" OR "IFRS S2" "sustainability" jobs Dubai OR UAE OR "Abu Dhabi" 2026
+"chief sustainability officer" OR "CSO" Dubai OR "Abu Dhabi" 2026 jobs
+"CSRD" OR "IFRS S2" OR "BRSR" "sustainability" jobs Dubai OR UAE OR "Abu Dhabi" 2026
+"UAE Net Zero 2050" OR "UAE climate" sustainability director jobs 2026
 ```
 
 #### WebSearch queries — Gulf consulting (Big 4 + specialist)
 ```
 site:linkedin.com/jobs "KPMG" "sustainability" OR "ESG" OR "climate" Dubai OR UAE OR "Saudi Arabia" Director OR "Senior Manager" 2026
-site:linkedin.com/jobs "EY" "sustainability" OR "ESG" OR "CCaSS" Dubai OR UAE OR "Saudi Arabia" Director OR "Senior Manager" 2026
-site:linkedin.com/jobs "PwC" "sustainability" OR "ESG" Dubai OR UAE OR "Saudi Arabia" Director OR "Senior Manager" 2026
+site:linkedin.com/jobs "EY" "sustainability" OR "ESG" OR "CCaSS" OR "climate" Dubai OR UAE OR "Saudi Arabia" Director OR "Senior Manager" 2026
+site:linkedin.com/jobs "PwC" "sustainability" OR "ESG" OR "climate risk" Dubai OR UAE OR "Saudi Arabia" Director OR "Senior Manager" 2026
 site:linkedin.com/jobs "Deloitte" "sustainability" OR "ESG" Dubai OR UAE OR "Saudi Arabia" Director OR "Senior Manager" 2026
-site:linkedin.com/jobs "ERM" OR "WSP" OR "Ramboll" "sustainability" OR "ESG" Dubai OR UAE OR "Saudi Arabia" 2026
+site:linkedin.com/jobs "ERM" OR "WSP" OR "Ramboll" OR "Arup" "sustainability" OR "ESG" OR "climate" Dubai OR UAE OR "Saudi Arabia" 2026
+site:linkedin.com/jobs "ESG assurance" OR "sustainability assurance" OR "ISAE 3000" consulting Gulf 2026
 "ESG" OR "sustainability" consulting Director "Dubai" OR "Abu Dhabi" OR "Riyadh" 2026 jobs
+"GHG accounting" OR "carbon advisory" OR "decarbonisation" consulting Gulf 2026 jobs
 ```
 
 ---
@@ -155,26 +192,69 @@ Target: Director / Senior Manager / Head of ESG. Pay: ₹75L-1.1Cr.
 Preferred: Bengaluru hybrid or remote India.
 
 #### Plain terms (portal CLIs)
+One term per CLI call. Covers all 8 keyword categories at SM/Director/Head level for India.
 ```
 ESG Director
 Head of ESG
+Sustainability Director
+Head of Sustainability
+ESG Lead
+VP ESG
+Director Sustainability
+ESG Senior Manager
+Sustainability Senior Manager
+Chief Sustainability Officer
 ESG Assurance
 Sustainability Assurance
-ESG Reporting Director
+ESG Verification
+Sustainability Verification
+ESG Audit
+Climate Risk
+Climate Strategy
+Climate Change Advisory
+Net Zero Strategy
+Decarbonisation
+GHG Accounting
+Carbon Accounting
+Scope 3
+GHG Inventory
+Carbon Management
+ESG Reporting
+Sustainability Reporting
+ESG Due Diligence
+Environmental Social Due Diligence
+IFC Performance Standards
+ESG Governance
+Responsible Business
+Sustainable Finance
+ESG Integration
 ```
 
 #### WebSearch queries — India
 ```
-site:linkedin.com/jobs "ESG Director" OR "Head of ESG" remote India 2026
-site:linkedin.com/jobs "ESG Assurance" OR "Sustainability Assurance" remote India 2026
-site:linkedin.com/jobs "ESG Reporting" Director OR "Senior Manager" India 2026
+site:linkedin.com/jobs "ESG Director" OR "Head of ESG" OR "VP ESG" India remote 2026
+site:linkedin.com/jobs "Sustainability Director" OR "Head of Sustainability" OR "Chief Sustainability Officer" India 2026
+site:linkedin.com/jobs "ESG Assurance" OR "Sustainability Assurance" OR "ISAE 3000" OR "AA1000" India 2026
+site:linkedin.com/jobs "ESG Verification" OR "Sustainability Verification" OR "ESG Audit" India 2026
+site:linkedin.com/jobs "ESG Reporting" OR "Sustainability Reporting" Director OR "Senior Manager" India 2026
+site:linkedin.com/jobs "BRSR Core" OR "BRSR" OR "CSRD" OR "IFRS S2" OR "GRI" Director India 2026
+site:linkedin.com/jobs "GHG accounting" OR "Carbon accounting" OR "GHG inventory" Director India remote 2026
+site:linkedin.com/jobs "Scope 3" OR "GHG Protocol" OR "ISO 14064" Director "Senior Manager" India 2026
+site:linkedin.com/jobs "climate risk" OR "TCFD" OR "climate strategy" Director India remote 2026
+site:linkedin.com/jobs "net zero" OR "decarbonisation" OR "decarbonization" strategy India Director 2026
+site:linkedin.com/jobs "ESG Due Diligence" OR "E&S due diligence" OR "IFC Performance Standards" India 2026
+site:linkedin.com/jobs "ESG governance" OR "sustainability governance" OR "responsible business" Director India 2026
+site:linkedin.com/jobs "sustainable finance" OR "ESG integration" OR "responsible investment" India Director 2026
 site:naukri.com "ESG" Director OR "Senior Manager" Bengaluru OR remote 2026
+site:naukri.com "Head of Sustainability" OR "Sustainability Director" OR "ESG Lead" Bengaluru 2026
+site:naukri.com "GHG" OR "carbon accounting" OR "net zero" Director "Senior Manager" India 2026
+site:naukri.com "ESG Assurance" OR "Sustainability Assurance" OR "ISAE 3000" India 2026
+site:naukri.com "BRSR" OR "CSRD" OR "ESG reporting" Director "Senior Manager" India 2026
 site:iimjobs.com ESG sustainability Director OR "Senior Manager" remote India
-site:linkedin.com/jobs "BRSR Core" OR "CSRD" OR "IFRS S2" Director India 2026
-site:linkedin.com/jobs "GHG accounting" OR "Scope 3" Director "Senior Manager" India remote 2026
-site:linkedin.com/jobs "ESG Due Diligence" OR "IFC Performance Standards" India 2026
-site:naukri.com "Head of Sustainability" OR "ESG Lead" OR "Sustainability Director" Bengaluru 2026
+site:iimjobs.com "climate risk" OR "GHG" OR "net zero" Director "Senior Manager" India
+site:iimjobs.com "ESG assurance" OR "sustainability reporting" Director India
 "Head of ESG" OR "Director ESG" OR "ESG Director" Bengaluru OR India jobs 2026
+"ESG" "ISAE 3000" OR "AA1000" assurance India Director 2026 jobs
 ```
 
 ---
@@ -182,24 +262,51 @@ site:naukri.com "Head of Sustainability" OR "ESG Lead" OR "Sustainability Direct
 ### Priority 1b: Finance / PE / DFI track (India + global remote)
 
 IFC PS due diligence is the differentiator. Target: ESG/E&S specialists at DFIs, PE firms, lenders, rating agencies.
+**Note on Impact Reporting:** "Impact reporting" terms are used ONLY for PE/VC/DFI contexts (see keyword note at bottom of file).
 
 #### Plain terms (portal CLIs)
+One term per CLI call. Covers ESG DD, assurance, impact reporting (PE/VC only), and sustainable finance.
 ```
 ESG Due Diligence
+Environmental Social Due Diligence
 IFC Performance Standards
-Environmental Social Governance Finance
+Equator Principles
 ESG Private Equity
 Sustainable Finance ESG
+Responsible Investment ESG
+ESG Lender
+ESG Infrastructure
+Impact Measurement
+Impact Reporting
+Portfolio ESG
+Fund ESG
+ESG Transaction Advisory
+ESMS Implementation
+ESG Rating
+ESG Analyst Finance
+Sustainability Finance Director
+SFDR Reporting
+PRI Reporting
+ESG Risk Finance
 ```
 
 #### WebSearch queries
 ```
 site:linkedin.com/jobs "IFC Performance Standards" OR "ESMS" OR "Equator Principles" ESG India remote 2026
-site:linkedin.com/jobs "ESG Due Diligence" "private equity" OR "infrastructure" India Director remote 2026
-site:linkedin.com/jobs "CRISIL" OR "MSCI" OR "S&P" ESG sustainability India Director 2026
-site:linkedin.com/jobs "Moody's" OR "Sustainalytics" OR "ISS ESG" ESG India 2026
-site:linkedin.com/jobs "ESG" OR "sustainability" "development finance" OR "DFI" remote India 2026
+site:linkedin.com/jobs "ESG Due Diligence" OR "E&S due diligence" "private equity" OR "infrastructure" India Director 2026
+site:linkedin.com/jobs "ESG Due Diligence" OR "environmental social" OR "pre-acquisition ESG" India remote 2026
+site:linkedin.com/jobs "ESG transaction advisory" OR "ESG M&A" OR "lender ESG" India Director 2026
+site:linkedin.com/jobs "impact reporting" OR "impact measurement" "private equity" OR "VC" OR "venture" India 2026
+site:linkedin.com/jobs "impact reporting" OR "SDG reporting" OR "Article 8" OR "Article 9" "fund" India 2026
+site:linkedin.com/jobs "SFDR" OR "TCFD" OR "PRI reporting" "fund" OR "PE" OR "asset management" India 2026
+site:linkedin.com/jobs "responsible investment" OR "portfolio ESG" OR "fund ESG" Director India 2026
+site:linkedin.com/jobs "CRISIL" OR "MSCI" OR "S&P Global" ESG sustainability India Director 2026
+site:linkedin.com/jobs "Moody's" OR "Sustainalytics" OR "ISS ESG" OR "FTSE Russell" ESG India 2026
+site:linkedin.com/jobs "ESG" OR "sustainability" "development finance" OR "DFI" OR "multilateral" India 2026
+site:linkedin.com/jobs "ESG assurance" OR "ISAE 3000" OR "AA1000" "finance" OR "PE" OR "bank" India 2026
+site:linkedin.com/jobs "sustainable finance" OR "green finance" OR "ESG integration" bank OR finance India Director 2026
 site:impactpool.org "ESG" OR "environmental social" OR "sustainability" India OR remote 2026
+site:impactpool.org "GHG" OR "climate" OR "net zero" India OR remote 2026
 site:adb.org "ESG" OR "environmental" OR "sustainability" remote 2026
 site:jobs.worldbank.org "ESG" OR "environmental" OR "sustainability" India OR remote 2026
 "ESG" "ISAE 3000" OR "AA1000" "rating" OR "assurance" India jobs Director 2026
@@ -213,21 +320,56 @@ site:devex.com "ESG" OR "environmental social governance" India OR remote Direct
 Deep technical expertise: GHG Protocol, ISO 14064, Scope 1/2/3, SBTi.
 
 #### Plain terms (portal CLIs)
+One term per CLI call. Full spectrum from GHG technical to climate strategy.
 ```
 GHG Accounting
 Decarbonisation Strategy
 Carbon Accounting
-Net Zero
-Scope 3
+Net Zero Strategy
+Scope 3 Manager
+GHG Inventory Manager
+Carbon Management
+Climate Change Manager
+Climate Risk Manager
+Climate Strategy
+Climate Transition Manager
+Low Carbon Strategy
+Carbon Neutral
+Science Based Targets
+SBTi Manager
+Emissions Reduction Manager
+Carbon Footprint Manager
+GHG Protocol
+ISO 14064
+Carbon Finance
+Climate Finance
+Physical Risk Manager
+Transition Risk Manager
+NGFS Scenario
+Climate Disclosure
+TCFD Director
+IFRS S2 Manager
+Carbon Market
+Voluntary Carbon
 ```
 
 #### WebSearch queries
 ```
-site:linkedin.com/jobs "GHG" "Scope 3" remote India Director OR "Senior Manager" 2026
-site:linkedin.com/jobs "BRSR" OR "CSRD" OR "IFRS S2" remote India 2026
-site:linkedin.com/jobs "Decarbonisation" OR "net zero" remote India consulting 2026
-site:naukri.com "GHG Protocol" OR "carbon accounting" remote India 2026
-site:linkedin.com/jobs "SBTi" OR "science based targets" Director India remote 2026
+site:linkedin.com/jobs "GHG accounting" OR "GHG inventory" OR "GHG Protocol" Director India remote 2026
+site:linkedin.com/jobs "Scope 3" OR "scope 1 2 3" OR "ISO 14064" Director "Senior Manager" India 2026
+site:linkedin.com/jobs "carbon accounting" OR "carbon management" OR "carbon footprint" Director India 2026
+site:linkedin.com/jobs "decarbonisation" OR "decarbonization" OR "net zero" strategy Director India 2026
+site:linkedin.com/jobs "SBTi" OR "science based targets" OR "emissions reduction" Director India 2026
+site:linkedin.com/jobs "climate risk" OR "TCFD" OR "IFRS S2" OR "NGFS" Director India remote 2026
+site:linkedin.com/jobs "climate transition" OR "transition risk" OR "physical risk" Director India 2026
+site:linkedin.com/jobs "climate strategy" OR "climate change advisory" OR "climate finance" India Director 2026
+site:naukri.com "GHG Protocol" OR "carbon accounting" OR "net zero" Director India 2026
+site:naukri.com "decarbonisation" OR "climate risk" OR "TCFD" Director "Senior Manager" India 2026
+site:linkedin.com/jobs "BRSR" OR "CSRD" OR "IFRS S2" "GHG" OR "climate" India Director 2026
+site:naukri.com "SBTi" OR "science based targets" OR "Scope 3" India Director 2026
+"GHG accounting" OR "carbon accounting" "Director" OR "Head" India remote 2026 jobs
+"net zero" OR "decarbonisation" strategy Director India jobs 2026
+site:linkedin.com/jobs "carbon market" OR "voluntary carbon" OR "carbon credits" India Director 2026
 ```
 
 ---
@@ -237,23 +379,44 @@ site:linkedin.com/jobs "SBTi" OR "science based targets" Director India remote 2
 Singapore government-mandated board. Many MNC and financial-sector employers must post here before hiring foreigners (Fair Consideration Framework). Target: Director / VP ESG, Head of Sustainability at banks, asset managers, MNCs.
 
 #### Plain terms (mycareersfuture-search CLI)
+One term per CLI call. Singapore job titles skew toward "Manager" at mid-senior level; "Director" and "VP" at senior.
 ```
 ESG Director
 Head of Sustainability
 Sustainability Director
 ESG Manager
-Climate Risk
+VP ESG
+Head of ESG
+Climate Risk Manager
+Climate Strategy
 GHG Accounting
 Sustainable Finance
+ESG Assurance
+Sustainability Assurance
+Carbon Accounting
+Net Zero Manager
+Decarbonisation
+ESG Reporting Manager
+Sustainability Reporting
+ESG Due Diligence
+Responsible Investment
+Impact Reporting
+ESG Governance
 ```
 
 #### WebSearch queries — Singapore
 ```
-site:linkedin.com/jobs "ESG" OR "sustainability" Director OR VP Singapore 2026
-site:linkedin.com/jobs "Head of Sustainability" OR "ESG Lead" Singapore bank OR finance 2026
-site:linkedin.com/jobs "TCFD" OR "IFRS S2" OR "GHG" Director Singapore 2026
+site:linkedin.com/jobs "ESG" OR "sustainability" Director OR VP OR "Head of" Singapore 2026
+site:linkedin.com/jobs "Head of Sustainability" OR "ESG Lead" OR "CSO" Singapore bank OR finance 2026
+site:linkedin.com/jobs "TCFD" OR "IFRS S2" OR "MAS ESG" OR "SGX sustainability" Director Singapore 2026
+site:linkedin.com/jobs "GHG" OR "carbon accounting" OR "net zero" Director Singapore 2026
+site:linkedin.com/jobs "ESG assurance" OR "sustainability assurance" OR "ISAE 3000" Singapore 2026
+site:linkedin.com/jobs "ESG due diligence" OR "responsible investment" OR "impact reporting" Singapore finance 2026
+site:linkedin.com/jobs "sustainable finance" OR "green finance" OR "ESG integration" Singapore 2026
 site:mycareersfuture.gov.sg "ESG" OR "sustainability" director OR manager 2026
+site:mycareersfuture.gov.sg "climate risk" OR "GHG" OR "net zero" director OR manager 2026
 "ESG Director" OR "Sustainability Director" OR "Head of ESG" Singapore jobs 2026
+"MAS climate" OR "SGX sustainability" OR "Singapore Green Plan" ESG Director jobs 2026
 ```
 
 ---
@@ -263,30 +426,57 @@ site:mycareersfuture.gov.sg "ESG" OR "sustainability" director OR manager 2026
 Fully remote at DFIs, multilaterals, global ESG consultancies, ESG SaaS. India-based acceptable.
 
 #### Plain terms (portal CLIs)
+One term per CLI call. Use with freehire (--region mena,apac) and LinkedIn (-l "India" or no location for global remote).
 ```
 ESG Director remote
 Sustainability Director remote
 Climate Risk Director remote
 ESG Assurance remote
 GHG Lead remote
+Head of Sustainability remote
+Net Zero Director remote
+Carbon Accounting remote
+Decarbonisation remote
+ESG Reporting remote
+Sustainability Assurance remote
+ESG Due Diligence remote
+Climate Strategy remote
+Sustainable Finance remote
+Impact Reporting remote
+Responsible Investment remote
+ESG Governance remote
+GHG Accounting remote
+Scope 3 remote
+ESG Transformation remote
 ```
 
 #### WebSearch queries
 ```
 site:inclimate.com "ESG" OR "sustainability" OR "GHG" remote Director OR "Senior Manager" OR "Lead"
+site:inclimate.com "climate risk" OR "net zero" OR "decarbonisation" remote Director OR Lead
+site:inclimate.com "ESG assurance" OR "sustainability assurance" OR "ISAE 3000" remote
+site:inclimate.com "ESG due diligence" OR "IFC Performance Standards" remote
 site:climatebase.org "ESG" OR "sustainability" OR "GHG" remote Director OR "Senior Manager"
-site:himalayas.app "ESG" OR "sustainability" OR "GHG" OR "climate risk" remote India-eligible
-site:wellfound.com "ESG" OR "sustainability" OR "climate" remote India
-site:hiring.cafe "ESG" OR "sustainability" OR "GHG" remote
+site:climatebase.org "climate risk" OR "TCFD" OR "net zero" remote Director
+site:climatebase.org "ESG assurance" OR "carbon accounting" OR "Scope 3" remote
+site:wellfound.com "ESG" OR "sustainability" OR "climate" OR "GHG" remote India
+site:hiring.cafe "ESG" OR "sustainability" OR "GHG" OR "climate risk" remote
 site:boards.greenhouse.io ("ESG" OR "sustainability" OR "GHG") ("remote" OR "Remote India" OR "Remote APAC")
+site:boards.greenhouse.io ("climate risk" OR "net zero" OR "decarbonisation") ("remote" OR "Remote India")
+site:boards.greenhouse.io ("ESG assurance" OR "sustainability assurance") ("remote" OR "Remote India")
 site:jobs.lever.co ("ESG" OR "sustainability" OR "GHG") ("remote" OR "Remote India")
 site:jobs.ashbyhq.com ("ESG" OR "sustainability" OR "GHG") ("remote" OR "Remote India")
 site:linkedin.com/jobs "ESG" OR "sustainability" remote "India" -relocation Director OR "Senior Manager" 2026
 site:linkedin.com/jobs "ESG assurance" OR "ISAE 3000" OR "AA1000" remote global 2026
-site:linkedin.com/jobs "IFC Performance Standards" OR "ESMS" remote global 2026
+site:linkedin.com/jobs "GHG accounting" OR "carbon accounting" OR "Scope 3" remote global 2026
+site:linkedin.com/jobs "climate risk" OR "TCFD" OR "net zero" remote Director global 2026
+site:linkedin.com/jobs "IFC Performance Standards" OR "ESMS" OR "Equator Principles" remote global 2026
+site:linkedin.com/jobs "ESG due diligence" OR "E&S due diligence" remote global 2026
+site:linkedin.com/jobs "impact reporting" OR "responsible investment" OR "SFDR" remote PE OR fund 2026
 "ESG" OR "sustainability reporting" "remote" "India" site:careers.ifc.org OR site:adb.org/careers
 site:southpole.com/careers ESG sustainability remote
 site:erm.com/careers sustainability ESG remote India
+site:climatechangecareers.com ESG OR sustainability Director remote India-eligible 2026
 ```
 
 ---
@@ -297,28 +487,46 @@ GCC/offshore delivery for Big 4 and large consulting firms. India only. Manager 
 India pay bands at target level: Senior Manager ₹40-65L, Director ₹65-90L+. Flag salary gap vs Gulf.
 
 #### Plain terms (portal CLIs)
+One term per CLI call. GCC roles skew to SM/Manager; use company name in term only where portal supports it.
 ```
 ESG Manager KPMG
 Sustainability Manager EY
 ESG Senior Manager Deloitte
-Carbon Manager PwC
+Sustainability Senior Manager PwC
 ESG Manager GCC India
+Climate Risk Manager GCC
+GHG Manager consulting
+Carbon Manager consulting
+ESG Assurance Manager
+Sustainability Assurance Manager
+ESG Reporting Manager consulting
+Climate Change Manager consulting
+ESG Due Diligence Manager
+Sustainable Finance Manager
 ```
 
 #### WebSearch queries
 ```
 site:linkedin.com/jobs "KPMG Delivery Network" OR "KDN" ESG sustainability Manager OR "Senior Manager" India 2026
+site:linkedin.com/jobs "KPMG" ESG OR sustainability OR "climate risk" OR "GHG" OR assurance India Manager 2026
 site:linkedin.com/jobs "EY GDS" OR "EY Global Delivery" ESG sustainability Manager OR "Senior Manager" India 2026
+site:linkedin.com/jobs "EY" "CCaSS" OR "climate change" OR "sustainability assurance" India Manager 2026
 site:linkedin.com/jobs "Deloitte USI" OR "Deloitte US India" ESG sustainability Manager OR "Senior Manager" India 2026
 site:linkedin.com/jobs "PwC" "Acceleration Center" ESG sustainability Manager OR "Senior Manager" India 2026
-site:naukri.com "KPMG" "ESG" OR "sustainability" Bengaluru Manager OR "Senior Manager" 2026
-site:naukri.com "EY" "ESG" OR "sustainability" Bengaluru Manager OR "Senior Manager" GDS 2026
-site:naukri.com "Deloitte" "ESG" OR "sustainability" Bengaluru Manager OR "Senior Manager" 2026
-site:naukri.com "PwC" "ESG" OR "sustainability" Bengaluru Manager OR "Senior Manager" 2026
+site:linkedin.com/jobs "ESG assurance" OR "sustainability assurance" OR "ISAE 3000" consulting India Manager 2026
+site:linkedin.com/jobs "GHG accounting" OR "carbon accounting" OR "net zero" consulting India Manager 2026
+site:linkedin.com/jobs "climate risk" OR "TCFD" OR "ESG due diligence" consulting India Manager 2026
+site:naukri.com "KPMG" "ESG" OR "sustainability" OR "climate" Bengaluru Manager OR "Senior Manager" 2026
+site:naukri.com "EY" "ESG" OR "sustainability" OR "GHG" Bengaluru Manager OR "Senior Manager" GDS 2026
+site:naukri.com "Deloitte" "ESG" OR "sustainability" OR "carbon" Bengaluru Manager OR "Senior Manager" 2026
+site:naukri.com "PwC" "ESG" OR "sustainability" OR "BRSR" Bengaluru Manager OR "Senior Manager" 2026
+site:naukri.com "ESG assurance" OR "sustainability assurance" consulting India Manager 2026
 site:iimjobs.com "ESG" "KPMG" OR "EY" OR "Deloitte" OR "PwC" Manager OR "Senior Manager" India 2026
-site:careers.kpmg.com ESG sustainability Manager OR "Senior Manager" India 2026
-site:jobs.ey.com ESG sustainability GDS India Manager OR "Senior Manager" 2026
-site:linkedin.com/jobs "Accenture" "sustainability" OR "ESG" India Manager OR "Senior Manager" 2026
+site:iimjobs.com "ESG assurance" OR "climate risk" OR "GHG" consulting India Manager
+site:careers.kpmg.com ESG sustainability OR climate OR GHG Manager OR "Senior Manager" India 2026
+site:jobs.ey.com ESG sustainability OR "climate change" GDS India Manager OR "Senior Manager" 2026
+site:linkedin.com/jobs "Accenture" "sustainability" OR "ESG" OR "climate" India Manager OR "Senior Manager" 2026
+site:linkedin.com/jobs "BCG" OR "McKinsey" OR "Bain" sustainability OR ESG India Manager OR "Senior Manager" 2026
 ```
 
 ---
@@ -357,6 +565,25 @@ Arabic-only postings: flag for user, not auto-excluded (many Gulf ESG roles use 
 ## Date Filter
 
 Last 14 days only. If posting date is unavailable, include but flag as "date unknown".
+
+---
+
+---
+
+## Keyword Reference — 8 Core Search Categories
+
+This table documents the full synonym set for each keyword category. Portal CLIs receive one plain term per call; WebSearch queries combine synonyms with OR operators. The `/scrape` skill uses Plain terms blocks above, not this table directly — this is the master reference for expanding or updating those blocks.
+
+| # | Category | Core terms | Synonyms / framework names | Scope rule |
+|---|----------|------------|---------------------------|-----------|
+| 1 | **Sustainability** | Sustainability Director, Head of Sustainability, VP Sustainability, CSO, Chief Sustainability Officer | Corporate Sustainability, Sustainability Strategy, Sustainable Development, Sustainability Transformation, Responsible Business, ESG & Sustainability | All tracks |
+| 2 | **ESG** | ESG Director, Head of ESG, VP ESG, ESG Lead, ESG Manager | ESG Governance, ESG Strategy, ESG Integration, ESG Transformation, ESG Risk, ESG Programme, ESG Analytics, Chief ESG Officer | All tracks |
+| 3 | **Climate** | Climate Risk, Climate Strategy, Climate Change Advisory, Climate Transition | TCFD, IFRS S2, NGFS, Climate Finance, Low Carbon, Physical Risk, Transition Risk, Climate Intelligence, Climate Disclosure, Net Zero, Decarbonisation, Carbon Neutral | All tracks |
+| 4 | **GHG Emissions** | GHG Accounting, GHG Inventory, Carbon Accounting, Carbon Management | GHG Protocol, ISO 14064, Scope 1 2 3, Scope 3, Carbon Footprint, Emissions Reduction, SBTi, Science Based Targets, Carbon Market, Voluntary Carbon, PCAF | All tracks |
+| 5 | **ESG Assurance** | ESG Assurance, Sustainability Assurance, ESG Verification | ISAE 3000, AA1000AS, Third Party Verification, ESG Audit, Limited Assurance, Reasonable Assurance, Non-financial Audit | All tracks |
+| 6 | **Sustainability Assurance** | Sustainability Assurance, Sustainability Verification, Sustainability Audit | ISAE 3000, AA1000AS, GRI verified, Assured disclosure | All tracks — overlaps with #5; use both sets |
+| 7 | **Impact Reporting** | Impact Reporting, Impact Measurement, ESG Reporting PE | SDG Reporting, SFDR, Article 8, Article 9, PRI Reporting, LP Reporting ESG, Portfolio ESG, Fund ESG, Impact Assessment | **PE / VC / DFI context only** — do NOT use in corporate or consulting queries |
+| 8 | **ESG Due Diligence** | ESG Due Diligence, E&S Due Diligence, Environmental Social Due Diligence | IFC Performance Standards, Equator Principles, ESMS, Pre-acquisition ESG, ESG Transaction Advisory, ESG M&A, Lender ESG, ESG Infrastructure | Finance / PE / DFI track primarily; also Gulf (IFC PS banks) |
 
 ---
 
