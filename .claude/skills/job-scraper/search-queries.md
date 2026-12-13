@@ -13,11 +13,13 @@
 |--------|--------|--------|------------|
 | `linkedin-search` | ✅ enabled | Global | `bun run .agents/skills/linkedin-search/cli/src/cli.ts search -q "<term>" -l "<location>" --jobage 14 --limit 20 --format json` |
 | `freehire-search` | ✅ enabled | MENA / APAC | `bun run .agents/skills/freehire-search/cli/src/cli.ts search -q "<term>" --region mena,apac --jobage 14 --limit 20 --format json --no-description` |
+| `mycareersfuture-search` | ✅ enabled | Singapore | `bun run .agents/skills/mycareersfuture-search/cli/src/cli.ts search -q "<term>" --jobage 14 --limit 20 --format json` |
 | `gracklehq-search` | ❌ disabled | Games industry — not relevant | — |
 | `into-design-systems-search` | ❌ disabled | Design jobs — not relevant | — |
 | `remotegamejobs-search` | ❌ disabled | Game industry — not relevant | — |
 
 **Coverage gap:** No portal CLIs for Naukri, iimjobs, GulfTalent, NaukriGulf. These boards use WebSearch fallback. Run `/add-portal` to build a Naukri CLI.
+GulfTalent is Cloudflare hard-blocked (not buildable as a CLI). Naukri requires recaptcha (not buildable). Both use WebSearch fallback.
 
 ---
 
@@ -226,6 +228,32 @@ site:linkedin.com/jobs "BRSR" OR "CSRD" OR "IFRS S2" remote India 2026
 site:linkedin.com/jobs "Decarbonisation" OR "net zero" remote India consulting 2026
 site:naukri.com "GHG Protocol" OR "carbon accounting" remote India 2026
 site:linkedin.com/jobs "SBTi" OR "science based targets" Director India remote 2026
+```
+
+---
+
+### Priority 2b: Singapore — MyCareersFuture (MCF CLI)
+
+Singapore government-mandated board. Many MNC and financial-sector employers must post here before hiring foreigners (Fair Consideration Framework). Target: Director / VP ESG, Head of Sustainability at banks, asset managers, MNCs.
+
+#### Plain terms (mycareersfuture-search CLI)
+```
+ESG Director
+Head of Sustainability
+Sustainability Director
+ESG Manager
+Climate Risk
+GHG Accounting
+Sustainable Finance
+```
+
+#### WebSearch queries — Singapore
+```
+site:linkedin.com/jobs "ESG" OR "sustainability" Director OR VP Singapore 2026
+site:linkedin.com/jobs "Head of Sustainability" OR "ESG Lead" Singapore bank OR finance 2026
+site:linkedin.com/jobs "TCFD" OR "IFRS S2" OR "GHG" Director Singapore 2026
+site:mycareersfuture.gov.sg "ESG" OR "sustainability" director OR manager 2026
+"ESG Director" OR "Sustainability Director" OR "Head of ESG" Singapore jobs 2026
 ```
 
 ---
